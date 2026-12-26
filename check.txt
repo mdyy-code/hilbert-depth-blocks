@@ -1,0 +1,4 @@
+Checked 790 individual blocks and 607146 monomial memberships.
+Mixed products checked: 7000
+Counts by gain over the sum of the individual depths: {0: 1434, 1: 2607, 2: 1964, 3: 853, 4: 135, 5: 7}
+PASS. All Hilbert coefficients and product-depth tests agreed.
